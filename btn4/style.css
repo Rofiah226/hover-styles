@@ -34,7 +34,7 @@ button::before{
     left: -10px;
     border-top: 4px solid rgba(17, 17, 137, 0.83) ;
     border-left: 4px solid rgba(17, 17, 137, 0.83) ;
-    transition: all 0.2s;
+    transition: all 1s;
 }
 
 button:hover:before{
@@ -51,7 +51,7 @@ button::after{
     border-right: 4px solid rgba(17, 17, 137, 0.83) ;
     width: 24px;
     height: 24px;
-    transition: all 0.2s;
+    transition: all 1s;
     
 }
 
